@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Brown Gold Cocoa</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <header class="site-header" role="banner">
+        <div class="container header-row">
+            <a class="logo" href="index.html">Brown Gold</a>
+            <nav role="navigation" aria-label="Main navigation">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">Menu</button>
+                <ul id="primary-menu" class="nav-list">
+                    <li class="nav-item"><a href="index.html">Home</a></li>
+                    <li class="nav-item"><a href="kerala-products.html">Kerala Products</a></li>
+                    <li class="nav-item"><a href="export-business.html">Export Business</a></li>
+                    <li class="nav-item"><a href="about.html">About</a></li>
+                    <li class="nav-item"><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <!-- About Hero Section -->
+        <section class="about-hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1>Our Story & Legacy</h1>
+                    <p>From Kerala's soil to global markets - The Brown Gold journey</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Story -->
+        <section class="section">
+            <div class="container">
+                <h2>Our Humble Beginnings</h2>
+                <p>From the scenic village of Manimala in Kerala's Kottayam district, Brown Gold emerged as a dream nurtured by K.J. Varghese - the renowned "Cocoa Man of Manimala." For over four decades, he tilled the same soil, believing that cocoa would one day find its rightful place in India and on the global stage.</p>
+                
+                <div class="milestone-timeline">
+                    <div class="milestone">
+                        <span class="year">2005</span>
+                        <p>Started as small farmer cooperative</p>
+                    </div>
+                    <div class="milestone">
+                        <span class="year">2021</span>
+                        <p>First international export to USA - Kerala's first farmer-led cocoa export</p>
+                    </div>
+                    <div class="milestone">
+                        <span class="year">2024</span>
+                        <p>Registered as Farmer Producer Company under Companies Act 2013</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Founder Section -->
+        <section class="section alt">
+            <div class="container">
+                <h2>Meet Our Visionary</h2>
+<div class="founder-profile">
+    <div class="founder-image">
+        <img src="images/founder/founder.png" alt="K.J. Varghese - Cocoa Man of Manimala">
+    </div>
+    <div class="founder-info">
+        <h3>K.J. Varghese - "Cocoa Man of Manimala"</h3>
+        <p>From humble beginnings as a small-scale farmer to becoming Kerala's renowned cocoa pioneer, K.J. Varghese's journey embodies the spirit of innovation and dedication that drives Brown Gold.</p>
+    </div>
+</div>
+            </div>
+        </section>
+
+        <!-- Team & Directors -->
+        <section class="section">
+            <div class="container">
+                <h2>Our Leadership Team</h2>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <h4>Board of Directors</h4>
+                        <p class="number">8 Members</p>
+                        <p>Experienced farmers, agricultural experts, and business leaders committed to sustainable cocoa farming</p>
+                    </div>
+                    <div class="team-card">
+                        <h4>Farmer Network</h4>
+                        <p class="number">500+ Families</p>
+                        <p>Strong partnerships with farmer cooperatives across Kerala ensuring sustainable supply chain</p>
+                    </div>
+                    <div class="team-card">
+                        <h4>Collective Experience</h4>
+                        <p class="number">15+ Years</p>
+                        <p>Combined expertise in cocoa cultivation, processing, and international market access</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Facts -->
+        <section class="section alt">
+            <div class="container">
+                <h2>Company Facts</h2>
+                <div class="facts-grid">
+                    <div class="fact-card">
+                        <h4>Registration Details</h4>
+                        <p><strong>CIN:</strong> U01500KL2025PTC092654</p>
+                        <p><strong>Registered Under:</strong> Companies Act 2013</p>
+                        <p><strong>Type:</strong> Farmer Producer Company</p>
+                    </div>
+                    <div class="fact-card">
+                        <h4>Capital Structure</h4>
+                        <p><strong>Authorized Capital:</strong> ₹3 Crores</p>
+                        <p><strong>Paid-up Capital:</strong> ₹1,40,000</p>
+                        <p><strong>Minimum Investment:</strong> ₹10,000 (5 shares)</p>
+                    </div>
+                    <div class="fact-card">
+                        <h4>Operations Scale</h4>
+                        <p><strong>Farmers:</strong> 500+ Families</p>
+                        <p><strong>Cultivation:</strong> 1000+ Acres</p>
+                        <p><strong>Experience:</strong> 15+ Years</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <small>© 2024 Brown Gold Cocoa Producer Company Ltd</small>
+        </div>
+    </footer>
+
+    <script>
+    // Mobile navigation toggle
+    (function () {
+        const btn = document.querySelector('.nav-toggle');
+        const menu = document.getElementById('primary-menu');
+        if (!btn || !menu) return;
+        btn.addEventListener('click', () => {
+            const expanded = btn.getAttribute('aria-expanded') === 'true';
+            btn.setAttribute('aria-expanded', String(!expanded));
+            menu.classList.toggle('open');
+        });
+    })();
+    </script>
+</body>
+</html>
